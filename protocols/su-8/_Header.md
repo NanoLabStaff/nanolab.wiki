@@ -1,4 +1,4 @@
-[[Recipes]] > [[Photolithography]] > [[SU-8]]
+[[Protocols]] > [[Photolithography]] > [[SU-8]]
 
 | [[SU-8 2um]] | [[SU-8 5um]] | [[SU-8 13um]] | [[SU-8 50um]] |
 | :----------: | :----------: | :-----------: | :----------: |
