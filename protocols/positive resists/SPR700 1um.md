@@ -1,5 +1,7 @@
-by Jonas M. Ribe
+*by Jonas M. Ribe*
+
 [[Discuss this protocol!|https://github.com/jribe/nanolab/issues/2]]
+
 ***
 
 1. Spin coat [[SPR700]]
