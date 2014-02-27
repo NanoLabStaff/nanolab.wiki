@@ -8,7 +8,7 @@
     [[/fig/ir_exposure.png|width=180px]]
 
 4. **Image Reversal Bake**
-    [[/fig/ir_ir_bake.png|width=180px]]
+    [[/fig/ir_bake.png|width=180px]]
 
 5. **Flood Exposure**
     [[/fig/ir_flood_exposure.png|width=180px]]
