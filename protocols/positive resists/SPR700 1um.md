@@ -1,3 +1,5 @@
+by Jonas M. Ribe  
+[[Issues|https://github.com/jribe/nanolab/issues/2]]
 1. Spin coat [[SPR700]]
 
 		4000rpm for 31s
