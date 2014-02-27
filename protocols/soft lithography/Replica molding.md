@@ -17,7 +17,7 @@
         placing it in desiccator together with a drop of silane. 
         Pump down and leave for 1-2h.
 
-3. **Mix PDMS**
+3. **Mix [[PDMS]]**
 
         Mix PDMS from Dow Corning’s Sylgard 184 two component silicone elastomer 
         kit with a ratio of 1:10 curing agent (cross-linker) to base (siloxane) 
