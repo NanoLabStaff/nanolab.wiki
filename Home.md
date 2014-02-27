@@ -1,4 +1,4 @@
-# NanoLab Tips#
+# NanoLab Process Database#
 
 ## Photolithography
 
@@ -29,7 +29,3 @@
     * [[PMMA]]
 * Negative resist
     * [[SU-8 EBL]]
-
-***
-
-## Nanoimprint lithography (NIL)
