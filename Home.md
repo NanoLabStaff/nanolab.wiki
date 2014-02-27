@@ -1,6 +1,6 @@
 # NanoLab Tips#
 
-[**Comments?**](https://github.com/jribe/nanolab/issues/new)
+[**Feedback**](https://github.com/jribe/nanolab/issues/new)
 
 ## Photolithography
 
