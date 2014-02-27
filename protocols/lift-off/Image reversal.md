@@ -37,4 +37,4 @@
 
 This process is trying to strike a balance between a pronounced undercut and stable structures down to a couple microns. If you want more or less pronounced undercuts use the data shown in [[AZ5214E]] to determine what parameters to change. In general though the exposure is the easiest to tweak.
 
-[https://github.com/jonasribe/nanolab/issues/3](Discuss this process)
+[Discuss this process](https://github.com/jonasribe/nanolab/issues/3)
