@@ -1,5 +1,5 @@
 by Jonas M. Ribe
-
+[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/2]]
 ***
 
 1. Spin coat [[SPR700]]
@@ -27,5 +27,3 @@ by Jonas M. Ribe
 		Dry w. N2
 
 ***
-
-Was this process helpful? [[Tell us!|https://github.com/jribe/nanolab/issues/2]]
