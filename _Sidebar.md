@@ -1,6 +1,6 @@
 ## Would you like to contribute? ##
 
-Use one of the templates below or submit your process to us by email.
+Use one of the templates below or submit your process to us at <nanolab@ntnu.no>.
 
 ### New lithography protocol ###
 
