@@ -1,3 +1,6 @@
+## PDMS Replica Molding Protocol ##
+by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+
 |    Steps   |                        Process                        |
 | :--------: | :---------------------------------------------------: |
 |  1. Mix    | 1:10 ratio curing agent/base by stirring for >5 min   |

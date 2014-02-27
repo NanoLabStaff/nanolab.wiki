@@ -1,4 +1,7 @@
 ## 50μm [[SU-8]] Process ##
+by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+
+***
 
 0. Adhesion layer (optional)
 
@@ -35,3 +38,5 @@
 		Dry w. N2
 
 6. Hard bake (optional)
+
+***

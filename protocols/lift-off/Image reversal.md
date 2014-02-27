@@ -1,4 +1,5 @@
 ## ~1.4μm [[AZ5214E]] Image Reversal Process ##
+by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
 
 ***
 
@@ -9,15 +10,15 @@
 
 2. Soft bake
 
-	 	95°C for 60s (right litho at 88degC) 
+		95°C for 60s (right litho at 88degC) 
 
 3. Exposure ([[MA-6]])
 
- 	  	15mJ/cm²
+		15mJ/cm²
 
 4. Image-reversal bake
 
-  	  	 112°C for 120s (low profile hot plate)
+		112°C for 120s (low profile hot plate)
 
 5. Flood exposure
 

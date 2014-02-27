@@ -1,4 +1,7 @@
 ## 1μm [[SU-8]] Process ##
+by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+
+***
 
 1. Spin coat [[SU-8 2]]
 
@@ -34,4 +37,4 @@
 ***
 
 [[SU-8-EBL-C.jpg]]  
-Dose matrix
+SU-8 dose matrix

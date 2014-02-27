@@ -1,4 +1,7 @@
 ## 13μm [[SU-8]] Process ##
+by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+
+***
 
 1. Spin coat [[SU-8 5]]
 
@@ -27,3 +30,5 @@
 		Rinse in fresh developer
 		Rinse in IPA
 		Dry w. N2
+
+***

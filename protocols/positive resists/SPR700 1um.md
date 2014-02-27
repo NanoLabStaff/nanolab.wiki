@@ -1,3 +1,8 @@
+## ~1um [[SPR700]] Protocol ##
+by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+
+***
+
 1. Spin coat [[SPR700]]
 
 		4000rpm for 31s
