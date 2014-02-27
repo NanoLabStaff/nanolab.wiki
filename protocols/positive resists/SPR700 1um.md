@@ -1,4 +1,4 @@
-## ~1μm [[SPR700]] Process ##
+# ~1μm [[SPR700]] Process #
 
 1. Spin coat [[SPR700]]
 
