@@ -1,4 +1,4 @@
-[[Home|Back]]
+## Chemicals
 
 * [[AMONIL]]
 * [[AZ5214E]]
