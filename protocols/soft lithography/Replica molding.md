@@ -42,23 +42,22 @@
 
 6. **Cure PDMS**
 
-        The PDMS is cured in a Termaks oven at 65°C for 2h.
+        Cure the PDMS in a Termaks oven at 65°C for 2h.
 
 7. **Peel PDMS**
 	
-	  	After cooling, the aluminum foil is peeled off the cured PDMS. 
-        Starting with the edge of the wafer, the PDMS is peeled off very slowly. 
-        The features side is immediately covered with plastic film to protect 
-        the features and improve the visibility of the features. 
+	Once cool, peel the aluminum foil off the cured PDMS. 
+        Start at the edge of the wafer and peel slowly. 
+        Cover the features side with a plastic film to protect 
+        the features and improve visibility when punching. 
 
-8. **Punch inlets**
+8. **Punch inlets** (optional)
 
-        The features are inspected and inlet holes are punched feature side up 
-        using 2mm, 4mm and 6mm UniCore punchers under a stereomicroscope.
+        Punch inlet holes for tubings using UniCore punchers.
 
 9. **Tape clean**
         
-        Pick up any particles or PDMS debris made by the puncher by covering the 
+        Pick up particles and PDMS debris made by the puncher by covering the 
         device with Scotch tape and peeling.
 
 10. **Plasma bond** 
