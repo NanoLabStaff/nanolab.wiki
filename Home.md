@@ -1,5 +1,7 @@
 # NanoLab Tips#
 
+![Comments?](https://github.com/jribe/nanolab/issues)
+
 ## Photolithography
 
 * Positive resists
