@@ -1,5 +1,7 @@
 ## ~1.4μm [[AZ5214E]] Image Reversal Process ##
 
+***
+
 1. Spin coat AZ5214E
 
 		4000rpm for 45s
