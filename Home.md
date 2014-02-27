@@ -1,6 +1,6 @@
 # NanoLab Process Database#
 
-## Photolithography
+**Photolithography**
 
 * Positive resists
     * [[SPR700 1um]]
@@ -14,17 +14,17 @@
 
 ***
 
-## Lift-off
+**Lift-off**
 * [[Image reversal]]
 
 ***
 
-## Soft lithography
+**Soft lithography**
 * [[Replica molding]]
 
 ***
 
-## Electron beam lithography (EBL)
+**Electron beam lithography (EBL)**
 * Positive resist
     * [[PMMA]]
 * Negative resist
