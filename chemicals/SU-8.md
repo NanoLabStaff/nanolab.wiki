@@ -1,6 +1,6 @@
 # SU-8
 
-*A [[negative resist|resists#negative]] for high aspect ratio features (useful for [[Soft lithography]]).*
+*A negative resist for high aspect ratio features (useful for [[Soft lithography]]).*
 
 SU-8 is an epoxy-based negative photoresist developed by IBM for the semiconductor industry (see Fig. 2.1.2).[9] SU-8 can be used for thicknesses ranging from below 1μm to 2mm and give very high aspect ratio structures (> 20 : 1 ) using standard contact photolithography. It shows great chemical and thermal stability in addition to being biocompatible.
 
@@ -12,25 +12,9 @@ SU-8 is most sensitive to light at 365 nm which coincides with the I-line of [[m
 
 ## Chemistries
 
-### [[SU-8 2]]
-      
-|                   Chemical                       | Concentration |
-| :----------------------------------------------: | :-----------: |
-| Gamma Butyrolactone (CAS: 96-48-0)               | 22-60%        |
-|Mixed Triarylsulfonium/ Hexafluoroantimonate Salt | 1.9%          |
-|Propylene Carbonate (CAS: 108-32-7)               | 1-5%          |
-|Epoxy Resin (CAS: 28906-96-9)                     | 35-75%        |
-
-### [[SU-8 5]]
-
-|                   Chemical                        | Concentration |
-| :-----------------------------------------------: | :-----------: |
-| Gamma Butyrolactone (CAS: 96-48-0)                | 22-60%        |
-| Mixed Triarylsulfonium/ Hexafluoroantimonate Salt | 2.5%          |
-| Propylene Carbonate (CAS: 108-32-7)               | 1-5%          |
-| Epoxy Resin (CAS: 28906-96-9)                     | 35-75%        |
-
-### [[SU-8 2100]]
+* [[SU-8 2]]
+* [[SU-8 5]]
+* [[SU-8 2100]]
 
 ## Removal
 
