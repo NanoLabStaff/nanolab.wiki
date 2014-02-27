@@ -10,7 +10,7 @@ by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
 
 2. Soft bake
 
-		95°C for 60s (right litho at 88degC) 
+		95°C for 60s
 
 3. Exposure ([[MA-6]])
 

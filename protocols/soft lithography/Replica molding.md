@@ -49,7 +49,7 @@ by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
 
 7. **Peel PDMS**
 	
-	Once cool, peel the aluminum foil off the cured PDMS. 
+		Once cool, peel the aluminum foil off the cured PDMS. 
         Start at the edge of the wafer and peel slowly. 
         Cover the features side with a plastic film to protect 
         the features and improve visibility when punching. 
