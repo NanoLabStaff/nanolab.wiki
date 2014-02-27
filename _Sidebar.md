@@ -14,4 +14,4 @@ Use one of the templates below or submit your process to us by email.
 
 ***
 
-[**Feedback**](https://github.com/jribe/nanolab/issues/new)
+[**Feedback**](https://github.com/jribe/nanolab/issues/new/1)
