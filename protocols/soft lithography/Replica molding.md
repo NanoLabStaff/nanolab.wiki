@@ -15,7 +15,7 @@
         Silanization facilitates the release of the PDMS from the mold. 
         This improves the durability of the mold. Silanize the mold by 
         placing it in desiccator together with a drop of silane. 
-        Pump down.
+        Pump down and leave for 1-2h.
 
 3. **Mix PDMS**
 
