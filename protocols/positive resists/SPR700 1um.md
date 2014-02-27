@@ -1,5 +1,3 @@
-*by [[Jonas M. Ribe|mailto:jonas.ribe@ntnu.no]]*
-
 ## ~1μm [[SPR700]] Process ##
 
 1. Spin coat [[SPR700]]
