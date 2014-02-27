@@ -1,6 +1,6 @@
 # NTNU NanoLab Process Database
 
-Welcome to the process database for NTNU NanoLab! Here you can find information related to [[chemicals]] in the cleanroom and protocols written by our own users. 
+Welcome to the process database for NTNU NanoLab! Here you can find protocols written by our own users and information related to [[chemicals]] and [[instruments]] in the cleanroom. 
 
 ## Protocols
 
