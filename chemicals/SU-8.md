@@ -1,6 +1,6 @@
 # SU-8
 
-*A negative resist for high aspect ratio features (useful for [[Soft lithography]]).*
+*A negative resist for high aspect ratio features (useful for [[Replica molding]]).*
 
 SU-8 is an epoxy-based negative photoresist developed by IBM for the semiconductor industry. SU-8 can be used for thicknesses ranging from below 1μm to 2mm and give very high aspect ratio structures (> 20 : 1 ) using standard contact photolithography. It shows great chemical and thermal stability in addition to being biocompatible.
 
