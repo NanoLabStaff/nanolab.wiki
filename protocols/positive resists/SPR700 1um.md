@@ -1,5 +1,3 @@
-## ~1μm [[SPR700]] Process ##
-
 1. Spin coat [[SPR700]]
 
 		4000rpm for 31s
@@ -11,7 +9,7 @@
 
 3. Exposure ([[MA-6]])
 
-	  	83mJ/cm² (11.7s @ 7.1mW/cm²)
+	  	83mJ/cm²
 
 4. Post-exposure bake 
 
