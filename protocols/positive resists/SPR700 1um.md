@@ -1,9 +1,3 @@
-*by Jonas M. Ribe*
-
-[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/2]]
-
-***
-
 1. Spin coat [[SPR700]]
 
 		4000rpm for 31s
@@ -29,3 +23,5 @@
 		Dry w. N2
 
 ***
+
+[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/2]]
