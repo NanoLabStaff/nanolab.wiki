@@ -30,6 +30,6 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 **Electron beam lithography (EBL)**
 * Positive resist
-    * [[PMMA]]
+    * [[PMMA 100nm]]
 * Negative resist
     * [[SU-8 EBL]]
