@@ -1,6 +1,10 @@
 # NanoLab Tips#
 
-![Comments?](https://github.com/jribe/nanolab/issues)
+![Comments?](https://github.com/jribe/nanolab/issues/new)
+
+<div class="tabnav-widget">
+      <a href="/jribe/nanolab/wiki/_new" class="button minibutton primary js-new-wiki-page">New Page</a>
+    </div>
 
 ## Photolithography
 
