@@ -26,5 +26,3 @@
 
 11. **Plasma bond**
     [[/fig/pdms_bond.png|width=180px]]
-
-[[_TOC_]]

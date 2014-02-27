@@ -12,6 +12,3 @@
 
 4. **Hard bake** (Optional)
     [[/fig/hard_bake.png|width=180px]]
-
-
-[[_TOC_]]

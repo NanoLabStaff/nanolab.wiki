@@ -10,7 +10,7 @@ SU-8 is an epoxy-based negative photoresist developed by IBM for the semiconduct
 SU-8 is most sensitive to light at 365 nm which coincides with the I-line of [[mercury (Hg) lamps|mercury lamp]] found in most contact aligners. The light is absorbed by photoactive triarylsulfonium hexafluorantimonium salts in the resist. The onium salts release a proton each which acts as a Lewis acid and induce cross-linking.[11] Each molecule can catalyze numerous polymerization re- actions. The process is further amplified by increased diffusion during the post-exposure bake. Chemically amplified photoresists like SU-8 are there- fore very sensitive to light and require fewer photons for full exposure.
 
 
-## Ingredients
+## Chemistries
 
 ### [[SU-8 2]]
       
@@ -35,6 +35,7 @@ SU-8 is most sensitive to light at 365 nm which coincides with the I-line of [[m
 ## Removal
 
 ### Remover PG
+
         Leave in solution @ 70°C. 
         Remover PG will swell and lift off minimally cross-linked SU-8 2000.
 
@@ -44,6 +45,3 @@ SU-8 is most sensitive to light at 365 nm which coincides with the I-line of [[m
         8 sccm CF4
         100mTorr
         10°C
-
-
-[MSDS](msds/SU-8_MSDS.pdf)
