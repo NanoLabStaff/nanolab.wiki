@@ -1,5 +1,4 @@
 by Jonas M. Ribe
-[[Comments|https://github.com/jribe/nanolab/issues/2]]
 
 ***
 
@@ -26,3 +25,7 @@ by Jonas M. Ribe
 		Last 10s stirring
 		Rinse for 30s DI
 		Dry w. N2
+
+***
+
+Was this process helpful? [[Tell us!|https://github.com/jribe/nanolab/issues/2]]
