@@ -1,6 +1,6 @@
 # Polydimethylsiloxane (PDMS)
 
-[[/fig/pdms.png|width=300px,align=center]]  
+[[/fig/pdms.png|align=center]]  
 PDMS is a silicon-based organic elastomer with repeating monomer unit SiO(CH3)_2. The elastomer can conform to structures smaller than 100 nm during [[replica molding]]. PDMS is typically supplied in a two component kit with a base (vinyl-terminated PDMS) and a curing agent (copolymers of methylhydrosiloxane and dimethylsiloxane mixed with a platinum complex). The low glass transition temperature keeps it liquid at room temperature.
 Upon mixing, a hydrosilylation reactions takes place between vinyl (SiCH=CH2) and hydrosilane (SiH) groups, cross-linking the polymer. 
 
