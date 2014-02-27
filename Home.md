@@ -8,8 +8,8 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 * Positive resists
     * [[SPR700 1um]]
-    * [[S1813 1p4um]]
-    * [[S1818 1p9um]]
+    * [[S1813 1.4um|S1813 1p4um]]
+    * [[S1813 1.9um|S1818 1p9um]]
 * Negative resists
     * [[SU-8 2um]]
     * [[SU-8 5um]]
@@ -19,12 +19,12 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 ***
 
 **Lift-off**
-* [[Image reversal]]
+* [[AZ5214E Image reversal resist|Image reversal]]
 
 ***
 
 **Soft lithography**
-* [[Replica molding]]
+* [[PDMS replica molding|Replica molding]]
 
 ***
 
