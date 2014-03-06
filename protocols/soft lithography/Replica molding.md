@@ -1,5 +1,5 @@
 ## PDMS Replica Molding Protocol ##
-by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
 |    Steps   |                        Process                        |
 | :--------: | :---------------------------------------------------: |

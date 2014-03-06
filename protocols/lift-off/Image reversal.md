@@ -1,5 +1,5 @@
 ## ~1.4μm [[AZ5214E]] Image Reversal Process ##
-by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
 ***
 

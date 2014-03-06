@@ -1,5 +1,5 @@
 ## 30kV 1μm [[SU-8]] Process ##
-by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
 ***
 

@@ -1,5 +1,5 @@
 ## ~1um [[SPR700]] Protocol ##
-by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
+by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
 ***
 
@@ -14,7 +14,7 @@ by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
 
 3. Exposure ([[MA-6]])
 
-	  	83mJ/cm²
+	  	~100mJ/cm²
 
 4. Post-exposure bake 
 
@@ -22,11 +22,13 @@ by Jonas M. Ribe (jonas.ribe(at)ntnu.no)
 
 5. Develop
 
-		MF-26A 40s
-		Last 10s stirring
+		MF-26A 40-60s (gently stirring)
 		Rinse for 30s DI
 		Dry w. N2
 
 ***
+
+[[100mJ_SPR700.jpg|width=400px]]  
+100mJ SPR700 cross section giving a ~80° positive profile
 
 [[Discuss this protocol!|https://github.com/jribe/nanolab/issues/2]]
