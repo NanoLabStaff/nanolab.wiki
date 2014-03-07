@@ -38,3 +38,5 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
 [[SU-8-EBL-C.jpg]]  
 SU-8 dose matrix
+
+[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/12]]

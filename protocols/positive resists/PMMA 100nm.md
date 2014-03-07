@@ -16,7 +16,7 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 3. Exposure ([[EBL]])
 
 	  	Features: Area
-	  	Energy: 10kV
+	  	HV: 10kV
 		Current: ~0.2nA
 	  	Dose: ~100μC/cm^2
 
@@ -31,3 +31,5 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 		100°C for 90s
 
 ***
+
+[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/11]]

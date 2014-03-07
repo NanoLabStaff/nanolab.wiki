@@ -68,3 +68,7 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
         Treat the surfaces to be bonded (glass or PDMS) with a short oxygen 
         plasma (e.g. 12s 50% O2, 50% power). Bring the surfaces in contact. 
         Finalize the bond by baking the device at 80°C for ~15 min.
+        
+***
+
+[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/10]]
