@@ -1,6 +1,6 @@
 ## Would you like to contribute?
 
-Use one of the templates below or submit your process to us at <nanolab@ntnu.no>.
+Use one of the templates below (requires a [GitHub account](https://github.com/join)) or submit your process to us at <nanolab@ntnu.no>.
 
 ### New lithography protocol
 
