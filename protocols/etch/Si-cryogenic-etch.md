@@ -48,6 +48,7 @@ by Kai Sandvold Beckwith (kai.beckwith@ntnu.no)
 ***
 
 **Expected results:**
+
 If all goes well, quite straight sidewalls should be obtained with this recipe, as shown in the images below. The selectivity to photoresist is typically about 1:10, while the selectivity to alumina is at least 1:1000.  Selectivity should be high to SiO2 as well, but this has not been tested. The roughly 45° structure at the base of large features is due to crystallographic-dependent etching at low temperatures. Ways around this have not been found at the moment, but the problem is less pronounced for shallower features.
 
 ![edge](https://f.cloud.github.com/assets/6916642/2383436/4a8849a8-a8fd-11e3-8672-70f3287f2e6e.jpg)
