@@ -2,7 +2,7 @@ by Kai Sandvold Beckwith (kai.beckwith@ntnu.no)
 
 ***
 
-1. Apply etch mask
+1. Apply etch mask ([[Alumina-mask]] protocol)
 
         Use photoresist (negative or positive), see separate protocol
         Alternatively, apply hardmask via lift-off/etch-back process, 
