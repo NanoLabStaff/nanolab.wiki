@@ -38,3 +38,8 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 **Etching**
 * [[Si cryogenic etch]]
+
+***
+
+**Deposition**
+* [[Alumina mask]]
