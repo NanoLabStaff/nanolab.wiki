@@ -14,4 +14,4 @@
    [[/fig/si_etch.png|width=180px]]
 
 7. **Mask removal (optional)**
-    [[/fig/si_mask_removal.png|width=180px]]
+    [[/fig/si_etch_mask_removal.png|width=180px]]
