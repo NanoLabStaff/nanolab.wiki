@@ -3,7 +3,7 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
 ***
 
-1. Spin coat [[PMMA A2]]
+1. Spin coat [[PMMA A2|PMMA]]
 
 		Step1:  500RPM for 10s 
 		Step2: 2000RPM for 45s 
