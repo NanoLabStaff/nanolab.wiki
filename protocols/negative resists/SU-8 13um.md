@@ -22,8 +22,6 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 		1min at 65°C
 		Ramp hot plate to 95°C 
 		2min at 95°C
-		Turn off hot-plate and leave sample until it has reached room temperature (~40min).
-		(Rapid cooling should be avoided).
 
 5. Develop
 
