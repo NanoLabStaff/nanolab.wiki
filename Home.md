@@ -44,3 +44,4 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 **Deposition**
 * [[Alumina mask]]
+* [[Gold nano particles|Making gold nano particles on carbon substrates by sputtering ]]
