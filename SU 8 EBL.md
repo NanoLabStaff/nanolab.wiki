@@ -61,11 +61,14 @@ See page [[Dilution-of-SU-8-2000-series]] for recipe of how to make different th
 2. Soft bake
 
 		1min at 95°C
-                Leave on cold plate 2 minutes before going to EBL.
+		Leave on cold plate 2 minutes before going to EBL.
 
 3. Exposure ([[EBL]])
 
-                Note: The doses vary by resist thickness, these are good for 1µm, but for thinner resists slightly smaller doses may be used, but the below doses work fine as well.
+		Note: The doses vary by resist thickness, 
+		these are good for 1µm. For thinner resists 
+		slightly smaller doses may be used, 
+		but the below doses work fine as well.
 
 
 	  	Features: Areas
