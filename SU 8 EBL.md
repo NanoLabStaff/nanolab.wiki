@@ -49,6 +49,7 @@ This is my protocol for exposing various nanostructures and microstructures of S
 See page [[Dilution-of-SU-8-2000-series]] for recipe of how to make different thicknesses of SU-8. See also [[this process information|http://ntnu.norfab.no/WebForms/Getfile.aspx?ticket=AGKIrOydFugfAzpNDdWQ0SbZhVNtmL2h]] on LIMS for general tips on using the EBL.
 
 0. Clean substrate (glass, silicon, others)
+
 		Rinse with acetone, IPA and DIW, blow dry.
 		Plasma clean 30s O2/50/50
 		Rinse again with acetone, IPA and DIW, blow dry.
@@ -93,6 +94,7 @@ See page [[Dilution-of-SU-8-2000-series]] for recipe of how to make different th
 		Current: 100pA
 		Dose: 50-60pC/cm
 4. PEB:
+
 		1min at 95°C
 		1min on cold plate
 5. Develop
