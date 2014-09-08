@@ -49,10 +49,10 @@ This is my protocol for exposing various nanostructures and microstructures of S
 See page [[Dilution-of-SU-8-2000-series]] for recipe of how to make different thicknesses of SU-8. See also [[this process information|http://ntnu.norfab.no/WebForms/Getfile.aspx?ticket=AGKIrOydFugfAzpNDdWQ0SbZhVNtmL2h]] on LIMS for general tips on using the EBL.
 
 0. Clean substrate (glass, silicon, others)
-                Rinse with acetone, IPA and DIW, blow dry.
-                Plasma clean 30s O2/50/50
-                Rinse again with acetone, IPA and DIW, blow dry.
-                Leave on 95°C for 2 minutes, place on cold plate for 1 minute.
+		Rinse with acetone, IPA and DIW, blow dry.
+		Plasma clean 30s O2/50/50
+		Rinse again with acetone, IPA and DIW, blow dry.
+		Leave on 95°C for 2 minutes, place on cold plate for 1 minute.
 
 1. Spin coat [[SU-8 2000]]
 
@@ -71,27 +71,38 @@ See page [[Dilution-of-SU-8-2000-series]] for recipe of how to make different th
 		but the below doses work fine as well.
 
 
-	  	Features: Areas
+		Features: Areas
 		HV: 30kV
 		Current: 100-500pA
-                Step size: 0.1µm
+		Step size: 0.1µm
 		Dose: 1μC/cm^2
 
-                Features: Curves
+		Features: Curves
 		HV: 30kV
 		Current: 100-500pA
-                Step size: 0.05µm
+		Step size: 0.05µm
 		Dose: 1.5μC/cm^2
                
-                Features: Single-pixel dots/pillars
+		Features: Single-pixel dots/pillars
 		HV: 30kV
 		Current: 100pA
-                Dose: 2000-2500aC
+		Dose: 2000-2500aC
                 
-                Features: Single-pixel lines
+		Features: Single-pixel lines
 		HV: 30kV
 		Current: 100pA
-                Dose: 50-60pC/cm
+		Dose: 50-60pC/cm
+4. PEB:
+		1min at 95°C
+		1min on cold plate
+5. Develop
+
+		~1 min in mrDev 600 (under agitation)
+		Rinse in fresh developer
+		Rinse in IPA
+		Dry w. N2 (g)
+
+Expected results: for the single-pixel exposures about 50-100 nm features are expected, depending on resist thickness. Areas should be well-defined with sharp edges.
 
 
 
