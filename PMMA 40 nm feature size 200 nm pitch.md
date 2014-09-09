@@ -1,4 +1,4 @@
-by Bjørn A. Strøm
+by Bjørn A. Strøm (bjorn.a.strom@ntnu.no)
 
 ***
 
