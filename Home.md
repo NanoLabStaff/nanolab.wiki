@@ -16,7 +16,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
     * [[SU-8 5um]]
     * [[SU-8 13um]]
     * [[SU-8 50um]]
-    * [[Dilution-of-SU-8-2000-series]]
+    * [[Dilution of SU-8 2000-series]]
 
 ***
 
@@ -33,7 +33,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 **Electron beam lithography (EBL)**
 * Positive resist
     * [[PMMA 100nm]]
-    * [[PMMA-40-nm-feature-size-200-nm-pitch]]
+    * [[PMMA 40 nm feature size 200 nm pitch]]
 * Negative resist
     * [[SU-8 EBL]]
 
