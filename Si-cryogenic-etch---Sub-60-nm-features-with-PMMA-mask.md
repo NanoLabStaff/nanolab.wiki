@@ -4,7 +4,7 @@ by Bjørn A. Strøm (bjorn.a.strom@ntnu.no)
 
 1. Apply etch mask
 
-     PMMA A4, 208 nm 
+          PMMA A4, 208 nm 
 
 2. Chamber clean
 
@@ -19,35 +19,35 @@ If Carbon chemistry has been used it could be necessary to wipe down the chamber
 
 3. Chamber condition
         
-        O2: 16 sccm
-        SF6: 34 sccm
-        RF power: 6 W
-        ICP power: 1000 W
-        T= -120 °C
-        Helium pressure: 10 torr
-        Chamber pressure: 6 mTorr
-        Time: At least 15 minutes
+          O2: 16 sccm
+          SF6: 34 sccm
+          RF power: 6 W
+          ICP power: 1000 W
+          T= -120 °C
+          Helium pressure: 10 torr
+          Chamber pressure: 6 mTorr
+          Time: At least 15 minutes
 
 4. Insert sample
 
-        Carrier type: Si, 2"
-        Sample mounting: Fomblin oil
+          Carrier type: Si, 2"
+          Sample mounting: Fomblin oil
 
 3. Strike
     
-       Could be necessary to start off with lower ICP and immediately increase it once the plasma is ignited
+          Could be necessary to start off with lower ICP and immediately increase it once the plasma is ignited
  
 4. Standard etch recipe:
 
-        O2: 16 sccm
-        SF6: 34 sccm
-        RF power: 6 W
-        ICP power: 1000 W
-        T= -120 °C
-        Helium pressure: 10 torr
-        Chamber pressure: 6 mTorr
-        Etch rate: 654 nm/min.
-        Selectivity: 1.5:1
+          O2: 16 sccm
+          SF6: 34 sccm
+          RF power: 6 W
+          ICP power: 1000 W
+          T= -120 °C
+          Helium pressure: 10 torr
+          Chamber pressure: 6 mTorr
+          Etch rate: 654 nm/min.
+          Selectivity: 1.5:1
 
 ***
 See papers: [Liu et al. "Super-selective cryogenic etching for sub-10 nm features"](http://dx.doi.org/10.1088/0957-4484/24/1/015305)
