@@ -50,8 +50,9 @@ If Carbon chemistry has been used it could be necessary to wipe down the chamber
           Selectivity: 1.5:1
 
 ***
-See papers: [Liu et al. "Super-selective cryogenic etching for sub-10 nm features"](http://dx.doi.org/10.1088/0957-4484/24/1/015305)
-[Wu et al. "Cryogenic etching of nano-scale silicon trenches with resist masks"](http://dx.doi.org/10.1016/j.mee.2010.11.055)
+See papers: 
+* [Liu et al. "Super-selective cryogenic etching for sub-10 nm features"](http://dx.doi.org/10.1088/0957-4484/24/1/015305)
+* [Wu et al. "Cryogenic etching of nano-scale silicon trenches with resist masks"](http://dx.doi.org/10.1016/j.mee.2010.11.055)
 
 Using laser endpoint detection and manually ending the etch process based on the observed reflection value change proved sufficient for obtaining consistent etch depth (not super accurate). Multiplying the initial reflection value by 0.65 gives a residual PMMA layer and an Si etch depth of approximately 220 nm.  
 The ICP power is extremely important for the anisotropic profile, and needs to be high. 
