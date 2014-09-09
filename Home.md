@@ -48,8 +48,8 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 **Etching**
 * Dry etch 
     * [[Si cryogenic etch]]
-* Resist strip
-    * [[Cured AMONIL]]
+* Wet etch
+    * [[Cured AMONIL resist strip]]
 
 ***
 
