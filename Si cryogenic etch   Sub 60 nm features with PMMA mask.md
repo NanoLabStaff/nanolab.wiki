@@ -18,7 +18,7 @@ by Bjørn A. Strøm (bjorn.a.strom@ntnu.no)
 If Carbon chemistry has been used it could be necessary to wipe down the chamber (contact Nanolab engineer) 
 
 3. Chamber condition
-        
+          
           O2: 16 sccm
           SF6: 34 sccm
           RF power: 6 W
