@@ -8,12 +8,12 @@ by Bjørn A. Strøm (bjorn.a.strom@ntnu.no)
 
 2. Chamber clean
 
-     O2: 40 sccm
-     SF6: 40 sccm
-        RF power: 100 W
-        ICP power: 1500 W
-        T= 20 °C
-        Chamber pressure: 15 mTorr
+          O2: 40 sccm
+          SF6: 40 sccm
+          RF power: 100 W
+          ICP power: 1500 W
+          T= 20 °C
+          Chamber pressure: 15 mTorr
 
 If Carbon chemistry has been used it could be necessary to wipe down the chamber (contact Nanolab engineer) 
 
