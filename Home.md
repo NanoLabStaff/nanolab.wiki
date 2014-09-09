@@ -39,8 +39,17 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 ***
 
+**Nanoimprint lithography (NIL)**
+* UV-curable resist
+    * [[AMONIL 180nm]]
+
+***
+
 **Etching**
-* [[Si cryogenic etch]]
+* Dry etch 
+    * [[Si cryogenic etch]]
+* Resist strip
+    * [[Cured AMONIL]]
 
 ***
 
