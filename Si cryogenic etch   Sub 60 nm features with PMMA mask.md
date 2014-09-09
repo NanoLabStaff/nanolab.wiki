@@ -4,12 +4,12 @@ by Bjørn A. Strøm (bjorn.a.strom@ntnu.no)
 
 1. Apply etch mask
 
-        PMMA A4, 208 nm 
+     PMMA A4, 208 nm 
 
 2. Chamber clean
 
-        O2: 40 sccm
-        SF6: 40 sccm
+     O2: 40 sccm
+     SF6: 40 sccm
         RF power: 100 W
         ICP power: 1500 W
         T= 20 °C
