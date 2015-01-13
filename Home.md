@@ -43,7 +43,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 **Nanoimprint lithography (NIL)**
 * UV-curable resist
     * [[AMONIL 180nm]]
-    * [[Dilution-of-AMONIL-MMS4-to-AMONIL-MMS10]]
+    * [[Dilution of AMONIL MMS4 to AMONIL MMS10]]
 
 ***
 
