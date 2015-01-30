@@ -15,6 +15,8 @@ Oxygen plasma treatments can be used to covalently bond PDMS to glass or PDMS to
 
 ***
 
+**Old parameters:**
+
 *From a simple bond comparison test, we gather that the oxygen flow has less impact on the bond strength than the plasma power. The Femto plasma cleaner gave consistently good results for 80% power, 50% O2 flow and 12s exposure time. For lower power, we had some samples fail. We suspect this to be a result of delayed ignition of the plasma. By doing longer exposures at lower power this problem would be minimized. However, too long exposures or too high intensity will reduce the bond strength as well.*
 
 ## Experimental 
