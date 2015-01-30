@@ -1,7 +1,7 @@
 by [Armend G. Håti](armend.hati@ntnu.no) and [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 ***
 
-**Updated 30.01.2015:** after having some issues with PDMS plasma bonding we cleaned the whole vacuum chamber by bead blasting. The plasma bonding is now consistent again, but the parameters have changed. Updated parameters are given below, but the comparison experiment has not been repeated.
+**Updated 30.01.2015:** After having some issues with PDMS plasma bonding we cleaned the whole vacuum chamber by bead blasting. The plasma bonding is now consistent again, but the parameters have changed. Updated parameters are given below, but the comparison experiment has not been repeated.
 
 Oxygen plasma treatments can be used to covalently bond PDMS to glass or PDMS to PDMS. The protocol is very simple:
 
