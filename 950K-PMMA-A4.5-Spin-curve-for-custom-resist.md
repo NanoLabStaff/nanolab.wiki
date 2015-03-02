@@ -3,7 +3,6 @@ by Simen Martinussen (simenmartinussen@gmail.com)
 
 ***
 
-by Simen Martinussen (simenmm@stud.ntnu.no)
 
 ***
 
