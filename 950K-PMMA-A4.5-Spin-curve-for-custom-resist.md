@@ -3,9 +3,6 @@ by Simen Martinussen (simenmartinussen@gmail.com)
 
 ***
 
-
-***
-
 Final spin time: 45s
 Acceleration: 1000 RPM/s
 
