@@ -33,6 +33,8 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 ***
 
 **Electron beam lithography (EBL)**
+* Spin curves
+    * [[Spin curve for custom resist 950K PMMA A4.5]]
 * Positive resist
     * [[PMMA 100nm]]
     * [[PMMA 40 nm feature size 200 nm pitch]]
