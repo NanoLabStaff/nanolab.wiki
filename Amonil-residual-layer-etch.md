@@ -23,7 +23,7 @@ Use Al2O3 carrier and Fomblin oil for mounting the sample.
 
 ***
 
-Example of using this recipe to etch Amonil residual layer. Substrate is SrTiO3(001). Before etch, the residual layer thickness was 30 nm. NIL stamp used for imprint was  210 nm high, 250 nm wide line pattern (600 nm pitch) from Eulitha.
+Example of using this recipe to etch AMONIL residual layer. Substrate is SrTiO3(001). Before etch, the residual layer thickness was 30 nm. NIL stamp used for imprint was  210 nm high, 250 nm wide line pattern (600 nm pitch) from Eulitha.
 
 ![600_etched_50s_scalebar](https://cloud.githubusercontent.com/assets/5024903/8118194/de041038-108d-11e5-82e1-cfac6e41a75d.jpg)
 
