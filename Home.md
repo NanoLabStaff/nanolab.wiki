@@ -54,6 +54,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 * Dry etch 
     * [[Si cryogenic etch]]
     * [[Si cryogenic etch - Sub 60 nm features with PMMA mask]]
+    * [[Si cryogenic etch - 70 nm holes]]
 * Wet etch
     * [[Cured AMONIL resist strip]]
 
