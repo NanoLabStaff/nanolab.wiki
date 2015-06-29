@@ -39,4 +39,4 @@ This recipe is for etching of holes of 70 nm diameter with PMMA as a mask. The P
 
 ***
 
-[Discuss this protocol](https://github.com/NanoLabStaff/nanolab/issues/27)
+[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/27)
