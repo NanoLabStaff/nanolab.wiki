@@ -25,3 +25,7 @@ This protocol describes the procedure for depositing an alumina (Al2O3)-based ha
 
 #### 6. Mask removal ####
 * Remove mask by incubation MF-26 developer. The alkaline developer etches aluminum readily, lifting off the alumina deposited on top. 1-5 minutes is typically sufficient. Heat or sonication can be applied to speed up the removal, but this is not usually necessary.
+
+***
+
+[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/14)
