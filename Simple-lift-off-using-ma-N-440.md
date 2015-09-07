@@ -32,3 +32,5 @@ by Jonas M. Ribe (jonas.ribe@gmail.com)
 ***
 
 This is a simple lift-off process for when you don't need high resolution patterns. There should be no need for using an ultrasonic bath or elevated temperatures to clear the resist using acetone.
+
+[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/32)
