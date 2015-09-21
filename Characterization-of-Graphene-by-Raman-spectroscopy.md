@@ -9,7 +9,7 @@ __1. Sample preparation__
  * Basically, a graphene on Cu-foil sample can be investigated by Raman spectroscopy. However,      the Raman spectrum of the sample has a sloped background due to emission from the Cu. On the contrary, the Raman spectrum of the graphene on SiO2/Si can be enhanced due to interference by the dielectric substrate. Therefore, the transferred graphene on SiO2/Si is more suitable for Raman study.
  * Put a graphene sample on the middle of slide glass. Make sure that the sample lies flat.
 
-![Trasnferred graphene on SiO2/Si](https://cloud.githubusercontent.com/assets/6793867/9986107/5b3ce9ea-6038-11e5-9997-efbf4ae57b96.png)
+![Transferred graphene on SiO2/Si](https://cloud.githubusercontent.com/assets/6793867/9986107/5b3ce9ea-6038-11e5-9997-efbf4ae57b96.png)
 
 __2. Load the sample__
 
