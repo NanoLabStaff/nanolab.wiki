@@ -73,5 +73,13 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 ***
 
 
-**Graphene**
+**Graphene Misc**
 * [[Graphene transfer from Cu substrate]]
+
+
+***
+
+
+**Characterization**
+* Raman Spectroscopy
+    * [[Characterization of Graphene by Raman spectroscopy]]
