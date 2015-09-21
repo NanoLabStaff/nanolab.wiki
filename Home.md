@@ -68,3 +68,10 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 * [[Gold nano particles|Making gold nano particles on carbon substrates by sputtering ]]
 * [[Sputtering of Si for SiO2 films]]
 * [[Growth of vertically aligned Carbon Nanotubes]]
+
+
+***
+
+
+**Graphene**
+* [[Graphene transfer from Cu substrate]]
