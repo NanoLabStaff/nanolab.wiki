@@ -73,7 +73,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 ***
 
 
-**Graphene Misc**
+**Graphene Transfer**
 * [[Graphene transfer from Cu substrate]]
 
 
