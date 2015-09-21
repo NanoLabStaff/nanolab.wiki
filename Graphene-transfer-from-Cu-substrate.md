@@ -52,3 +52,5 @@ After being rinsed in water, the graphene is transferred to the target substrate
 **Remove PMMA**
 Place the sample in acetone overnight to remove the PMMA. Let it dry in room temperature afterwards (rinsing in water increases the chance of tears and mechanical stress in the graphene) for at least 1-2 hours. To further remove transfer residues, it is possible to anneal the sample at 300°C for three hours.
 ***
+
+[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/33]]
