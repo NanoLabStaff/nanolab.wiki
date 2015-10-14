@@ -58,6 +58,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
     * [[Si cryogenic etch - Sub 60 nm features with PMMA mask]]
     * [[Si cryogenic etch - 70 nm holes]]
     * [[CAIBE etch of AMONIL]]
+    * [[AMONIL residual layer etch]]
 * Wet etch
     * [[AMONIL resist strip]]
 
