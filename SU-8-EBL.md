@@ -106,8 +106,3 @@ See page [[Dilution-of-SU-8-2000-series]] for recipe of how to make different th
 
 Expected results: for the single-pixel exposures about 50-100 nm features are expected, depending on resist thickness. Areas should be well-defined with sharp edges.
 
-
-
-
-		
-[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/12]]
