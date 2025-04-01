@@ -19,5 +19,3 @@ Spin speed [RPM] | Thickness [nm]
 Spin speed of 7000 RPM is probably not recommended for the sake of the spin coater.
 
 ![spin curve](https://cloud.githubusercontent.com/assets/3648091/6370649/012bf542-bcf3-11e4-903a-fb8ce55246bb.png)
-
-[[Discuss this protocol!|https://github.com/NanoLabStaff/nanolab/issues/26]]
