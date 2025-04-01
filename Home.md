@@ -1,6 +1,12 @@
 # NTNU NanoLab Process Wiki
 
 Welcome to the process Wiki for NTNU NanoLab! Here you will find protocols written by our own users in addition to information related to the instruments and chemicals in our cleanroom. 
+<details>
+  <summary>Disclaimer</summary>
+
+Currently (April-2025), this repository contains only a public Nanolab Protocol Wiki. Information contained herein is considered to be for public use. Protocols and additiona information are voluntary contributions. The information may not reflect the most up-to-date methods or be fully validated. Use at your own risk. For NTNU Nanolab member users, the main source for information can be found on the [LIMS](http://ntnu.norfab.no/) website and forum within.
+</details>
+
 * For instrument booking use [LIMS](http://ntnu.norfab.no).  
 * Discussions are hosted on the NanoLab Forum in [LIMS](http://ntnu.norfab.no).
 
