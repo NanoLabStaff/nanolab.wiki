@@ -61,6 +61,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
     * [[AMONIL residual layer etch]]
 * Wet etch
     * [[AMONIL resist strip]]
+    * [[Preparing 30 wt% KOH]]
 
 ***
 
@@ -80,9 +81,6 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 ***
 
-**Recipes**
-* [[Preparing 30 wt% KOH]]
-***
 
 
 **Characterization**
