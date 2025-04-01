@@ -27,6 +27,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 **Lift-off**
 * [[AZ5214E Image reversal resist|Image reversal]]
+* [[AZ5214E lift-off with MLA]]
 * [[PMMA lift-off 50-60nm feature size 110nm pitch|PMMA-lift-off-50-60-nm-feature-size,-110-nm-pitch]]
 * [[Simple lift-off using ma-N 440]]
 
