@@ -26,5 +26,3 @@ by Vilde Sørdal (vildesof@stud.ntnu.no)
         Remove AMONIL in a piranha solution for about 30 minutes.
 
 ***
-
-[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/28)
