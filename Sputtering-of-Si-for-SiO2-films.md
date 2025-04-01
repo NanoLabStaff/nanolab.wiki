@@ -39,5 +39,3 @@ Reducing oxygen content of the plasma may increase the refractive index and/or g
 Increasing deposition power may increase the refractive index and/or give less oxidised films. It may also reduce the homogeneity of the film.
 
 ***
-
-[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/30)
