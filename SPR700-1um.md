@@ -29,5 +29,3 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 ***
 
 100mJ SPR700 cross section giving a ~80° positive profile
-
-[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/2]]
