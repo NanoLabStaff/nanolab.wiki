@@ -80,6 +80,10 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 ***
 
+**Recipes**
+* [[Preparing 30 wt% KOH]]
+***
+
 
 **Characterization**
 * Raman Spectroscopy
