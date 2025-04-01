@@ -34,5 +34,3 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 6. Hard bake (optional)
 
 ***
-
-[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/9]]
