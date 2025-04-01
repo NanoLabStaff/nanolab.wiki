@@ -70,5 +70,3 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
         Finalize the bond by baking the device at 80°C for ~15 min.
         
 ***
-
-[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/10]]
