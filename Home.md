@@ -6,8 +6,8 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 ## Protocols
 
-**Photolithography**
-
+<details>
+  <summary>Photolithography</summary>
 * [[Photomask Fabrication]]
 
 <details>
@@ -32,6 +32,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 * [[Dilution of SU-8 2000-series]]
 * [[Inclined Photolithography of SU-8 (45 µm)]]
 </details>
+</details>
 
 ***
 
@@ -47,16 +48,17 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 ***
 
-**Soft lithography**
+<details>
+  <summary>Soft lithography</summary>
 * [[PDMS replica molding|Replica molding]]
 * [[PDMS plasma bonding|PDMS plasma bonding]]
+</details>
 
 ***
-
-**Electron beam lithography (EBL)**
+<details>
+  <summary>Electron beam lithography (EBL)</summary>
 
 * [[Standard Procedure for CSAR62 on Si with BEAMER PEC]]
-
 * Spin curves
     * [[950K PMMA A4.5 Spin curve for custom resist]]
 
@@ -74,17 +76,22 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 * [[SU-8 EBL]]
 </details>
+</details>
 
 ***
 
-**Nanoimprint lithography (NIL)**
+
+<details>
+  <summary>Nanoimprint lithography (NIL)</summary>
 * UV-curable resist
     * [[AMONIL 180nm]]
     * [[Dilution of AMONIL MMS4 to AMONIL MMS10]]
+</details>
 
 ***
 
-**Etching**
+<details>
+  <summary>Etching</summary>
 <details>
   <summary>Dry etch</summary>
 
@@ -103,6 +110,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 * [[AR-PC 5040 Protective coating for KOH etching]]
 * [[Preparing 30 wt% KOH]]
 </details>
+</details>
 
 ***
 
@@ -117,14 +125,15 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 
 ***
 
-
-**Graphene Transfer**
+<details>
+  <summary>Graphene Transfer</summary>
 * [[Graphene transfer from Cu substrate]]
+</details>
 
 ***
 
-
-
-**Characterization**
+<details>
+  <summary>Characterization</summary>
 * Raman Spectroscopy
     * [[Characterization of Graphene by Raman spectroscopy]]
+</details>
