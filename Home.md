@@ -18,6 +18,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
     * [[SU-8 50um]]
     * [[SU-8 100um]]
     * [[Dilution of SU-8 2000-series]]
+    * [[Inclined Photolithography of SU-8 (45 µm)]]
 
 ***
 
