@@ -32,4 +32,3 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
 ***
 		
-[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/6]]
