@@ -1,6 +1,8 @@
 ## 5μm [[SU-8]] Process ##
 by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
+🔴 01.04.2025 --- _Recipe requires update: Users have reported 2.8um thick resist on a 4" silicon wafer._ 🔴
+
 ***
 
 1. Spin coat [[SU-8 5]]
