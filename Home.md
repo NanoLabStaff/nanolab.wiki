@@ -62,6 +62,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 * Wet etch
     * [[AMONIL resist strip]]
     * [[Etching Si with 30 wt% KOH]]
+    * [[AR-PC 5040 Protective coating for KOH etching]]
     * [[Preparing 30 wt% KOH]]
 
 ***
