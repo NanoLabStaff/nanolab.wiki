@@ -14,5 +14,3 @@ by Nimi Gopalakrishnan (nimi.gopalakrishnan@ntnu.no)
       Repeat Piranha if required.
 
 ***
-
-[Discuss this protocol!](https://github.com/jonasribe/nanolab/issues/18)
