@@ -19,5 +19,3 @@ by Nimi Gopalakrishnan (nimi.gopalakrishnan@ntnu.no)
 
 
 ***
-
-[Discuss this protocol!](https://github.com/jonasribe/nanolab/issues/17)
