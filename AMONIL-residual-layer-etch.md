@@ -28,5 +28,3 @@ Example of using this recipe to etch AMONIL residual layer. Substrate is SrTiO3(
 ![600_etched_50s_scalebar](https://cloud.githubusercontent.com/assets/5024903/8118194/de041038-108d-11e5-82e1-cfac6e41a75d.jpg)
 
 ***
-
-[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/29)
