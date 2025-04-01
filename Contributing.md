@@ -1,5 +1,3 @@
-# Contributing #
-
 ## Getting started ##
 
 * [Register a GitHub account](https://github.com/join)
