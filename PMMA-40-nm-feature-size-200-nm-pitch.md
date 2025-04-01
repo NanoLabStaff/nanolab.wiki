@@ -34,4 +34,3 @@ by Bjørn A. Strøm (bjorn.a.strom@ntnu.no)
 Process writing time with 100 um write field: 2 hours and 10 minutes per square mm.
 ![7degdevelop2min_q72m](https://cloud.githubusercontent.com/assets/8706530/4198585/e5fbd170-37fa-11e4-9bcf-71e50c462bee.png)
  
-[Discuss this protocol!](https://github.com/jonasribe/nanolab/issues/20)
