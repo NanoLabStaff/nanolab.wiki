@@ -18,5 +18,3 @@ The diluted resist must be used the following day. Do NOT use after two days or 
 This recipe makes 1.2 g of AMONIL MMS10. This is enough for 2-3 imprints on 2" wafers. If you want another amount, you can calculate from these parameters:
 
 AMONIL MMS4 consists of 1 part AMONIL and 4 parts solvent. AMONIL MMS10 consists of 1 part AMONIL and 10 parts solvent. Therefore, for diluting MMS4 to correspond to MMS10, 1 part of MMS4 must be mixed with 1.2 parts of solvent (ethylene glycol monoisopropyl ether (CAS number 109-59-1)).
-
-[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/23)
