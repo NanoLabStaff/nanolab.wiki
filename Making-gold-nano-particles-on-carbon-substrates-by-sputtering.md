@@ -10,4 +10,3 @@ The Cressington sputtercoater can be used to deposit gold nano particles on a ca
 Dark field STEM image taken on the Hitachi S-5500 of gold nanoparticles on a TEM grid with ultrathin carbon support. The sample was created by a 1 nm sputtering target. No annealing was performed.
 
 ***
-[Discuss this protocol](https://github.com/jonasribe/nanolab/issues/16)
