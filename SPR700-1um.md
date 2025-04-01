@@ -10,7 +10,7 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 
 2. Soft bake
 
-		95°C for 60s
+		95°C for 60s (right hot plate in litho)
 
 3. Exposure ([[MA-6]])
 
