@@ -69,4 +69,3 @@ References
 [1] Malard, L. M.; Pimenta, M. A.; Dresselhaus, G.; Dresselhaus, M. S. Phys. Rep. 2009, 473 (5-6), 51–87.
 
 ***
-[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/36]]
