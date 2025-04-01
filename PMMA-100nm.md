@@ -31,5 +31,3 @@ by [Jonas M. Ribe](mailto:jonas.ribe@ntnu.no)
 		100°C for 90s
 
 ***
-
-[[Discuss this protocol!|https://github.com/jribe/nanolab/issues/11]]
