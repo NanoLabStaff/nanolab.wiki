@@ -46,5 +46,3 @@ Pitch can possibly be reduced to 90 nm, but defocusing over large distances migh
 Resist thickness values may be significantly inaccurate.
 
 ![image](https://cloud.githubusercontent.com/assets/3648091/6149582/08d995e0-b20a-11e4-92e6-4639ea4601d8.png)
-
-[[Discuss this protocol!|https://github.com/NanoLabStaff/nanolab/issues/25]]
