@@ -43,7 +43,7 @@ Welcome to the process database for NTNU NanoLab! Here you will find protocols w
 * Positive resist
     * [[PMMA 100nm]]
     * [[PMMA 40 nm feature size 200 nm pitch]]
-    * [[CSAR AR 6200-13]]
+    * [[CSAR AR 6200 13 Anisole (0.15um)]]
 * Negative resist
     * [[SU-8 EBL]]
 
