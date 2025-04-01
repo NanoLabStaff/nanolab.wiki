@@ -57,4 +57,3 @@ Using the Femto plasma cleaner in the characterization finger we tested the bond
 |     50      |        80         |      12      |                       both good                    |     50      |        20        |        48     |
 
 ***
-[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/22)
