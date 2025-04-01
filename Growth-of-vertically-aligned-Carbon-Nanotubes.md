@@ -49,5 +49,3 @@ Carbon nanotubes were grown by this method, but these structures varied greatly 
 All images have been taken at the NTNU Nanolab by Jon Oddvar Kolnes. Most of them can be found in my Master's Thesis "Fabrication and characterisation of a vertically aligned Forest of Carbon Nanotubes towards a superhydrophobic Surface".
 
 ***
-
-[Discuss this protocol!](https://github.com/NanoLabStaff/nanolab/issues/31)
