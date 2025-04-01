@@ -57,5 +57,3 @@ See papers:
 Using laser endpoint detection and manually ending the etch process based on the observed reflection value change proved sufficient for obtaining consistent etch depth (not super accurate). Multiplying the initial reflection value by 0.65 gives a residual PMMA layer and an Si etch depth of approximately 220 nm.  
 The ICP power is extremely important for the anisotropic profile, and needs to be high. 
 ![perfect2_q24](https://cloud.githubusercontent.com/assets/8706530/4199792/189bc1a4-3809-11e4-8ac3-5d43866bb6d8.png)
-
-[Discuss this protocol!](https://github.com/jonasribe/nanolab/issues/21)
