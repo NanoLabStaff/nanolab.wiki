@@ -1,6 +1,8 @@
 # NTNU NanoLab Process Wiki
 
-Welcome to the process database for NTNU NanoLab! Here you will find protocols written by our own users in addition to information related to the instruments and chemicals in our cleanroom. For instrument booking use [LIMS](http://ntnu.norfab.no).
+Welcome to the process database for NTNU NanoLab! Here you will find protocols written by our own users in addition to information related to the instruments and chemicals in our cleanroom. 
+* For instrument booking use [LIMS](http://ntnu.norfab.no).  
+* Discussions are hosted on the NanoLab Forum in [LIMS](http://ntnu.norfab.no).
 
 ## Protocols
 
