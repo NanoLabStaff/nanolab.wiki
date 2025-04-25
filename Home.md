@@ -106,12 +106,12 @@ Currently (April-2025), this repository contains only a public Nanolab Protocol 
 * [[Si cryogenic etch - 70 nm holes]]
 * [[CAIBE etch of AMONIL]]
 * [[AMONIL residual layer etch]]
+* [[SF6 plasma isotropic etch for Si]]
 </details>
 
 <details>
   <summary>Wet etch</summary>
 
-* [[SF6 plasma isotropic etch for Si]]
 * [[AMONIL resist strip]]
 * [[Etching Si with 30 wt% KOH]]
 * [[AR-PC 5040 Protective coating for KOH etching]]
