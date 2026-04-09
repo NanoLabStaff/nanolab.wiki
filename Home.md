@@ -141,8 +141,7 @@ Currently (April-2025), this repository contains only a public Nanolab Protocol 
 
 <details>
   <summary>Characterization</summary>
-* Raman Spectroscopy  
-    * [[Characterization of Graphene by Raman spectroscopy]]
+  [[Characterization of Graphene by Raman spectroscopy]]
 </details>
 
 ***
