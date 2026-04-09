@@ -14,6 +14,7 @@ Currently (April-2025), this repository contains only a public Nanolab Protocol 
 
 <details>
   <summary>Photolithography</summary>
+
 * [[Photomask Fabrication]]
 
 <details>
@@ -56,6 +57,7 @@ Currently (April-2025), this repository contains only a public Nanolab Protocol 
 
 <details>
   <summary>Soft lithography</summary>
+
 * [[PDMS replica molding|Replica molding]]  
 * [[PDMS plasma bonding|PDMS plasma bonding]]  
 </details>
@@ -89,9 +91,10 @@ Currently (April-2025), this repository contains only a public Nanolab Protocol 
 
 <details>
   <summary>Nanoimprint lithography (NIL)</summary>
+
 * UV-curable resist  
-    * [[AMONIL 180nm]]  
-    * [[Dilution of AMONIL MMS4 to AMONIL MMS10]]  
+* [[AMONIL 180nm]]  
+* [[Dilution of AMONIL MMS4 to AMONIL MMS10]]  
 </details>
 
 ***
