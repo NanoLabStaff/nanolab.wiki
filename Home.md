@@ -134,7 +134,7 @@ Currently (April-2025), this repository contains only a public Nanolab Protocol 
 
 <details>
   <summary>Graphene Transfer</summary>
-* [[Graphene transfer from Cu substrate]]  
+[[Graphene transfer from Cu substrate]]  
 </details>
 
 ***
@@ -148,4 +148,4 @@ Currently (April-2025), this repository contains only a public Nanolab Protocol 
 
 <details>
   <summary>FIB</summary>
-* [[TEM specimen preparation in FIB]]  
+[[TEM specimen preparation in FIB]]  
